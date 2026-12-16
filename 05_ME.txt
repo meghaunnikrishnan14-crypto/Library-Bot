@@ -1,0 +1,40 @@
+DEPARTMENT: Mechanical Engineering (ME)
+
+ABOUT THE DEPARTMENT
+The Mechanical Engineering department studies mechanics, materials, manufacturing, thermodynamics, fluid mechanics, machine design, heat transfer, CAD/CAM and industrial engineering.
+
+SUBJECT AREAS AND SEARCH KEYWORDS
+Engineering mechanics; strength of materials; thermodynamics; fluid mechanics; heat transfer; theory of machines; machine design; manufacturing technology; metrology; CAD/CAM; industrial engineering; automobile engineering; robotics.
+
+SAMPLE BOOK CATALOGUE
+Note: These are example reference titles for chatbot testing and discovery. They are NOT confirmation that the books are owned, currently available, or prescribed by the institution. Verify title, author, edition, call number and availability against the actual library catalogue.
+
+Title | Author(s) | Category
+Engineering Mechanics | R. C. Hibbeler | Statics and dynamics
+Mechanics of Materials | R. C. Hibbeler | Strength of materials
+Engineering Thermodynamics | P. K. Nag | Thermodynamics
+Fluid Mechanics | Frank M. White | Fluid mechanics
+Heat and Mass Transfer | Yunus A. Çengel and Afshin J. Ghajar | Heat transfer
+Theory of Machines | S. S. Rattan | Kinematics and dynamics of machinery
+A Textbook of Machine Design | R. S. Khurmi and J. K. Gupta | Machine design
+Manufacturing Technology | P. N. Rao | Manufacturing processes
+
+SUGGESTED JOURNAL AND RESEARCH SEARCHES
+Use the library's subscribed databases or approved academic repositories to search for peer-reviewed journals, conference papers and research articles in the subject areas above. Database access and subscriptions must be confirmed by the institution.
+
+FREQUENTLY ASKED QUESTIONS
+Q: Where can I find machine design books?
+A: Search the Machine Design category or A Textbook of Machine Design by R. S. Khurmi and J. K. Gupta.
+
+Q: What topics are covered by mechanical engineering?
+A: The department covers mechanics, materials, thermal sciences, manufacturing, design and related technologies.
+
+Q: Are the listed books available now?
+A: Availability is not verified. Treat the titles as recommended references until checked in the library catalogue.
+
+CHATBOT RESPONSE GUIDELINES
+- Answer using the information in this department document.
+- If a requested title or detail is not listed, say that the document does not contain that information.
+- Never claim that a book is available, issued, reserved, or located on a shelf unless connected to a verified live library system.
+- Ask the user for a title, author, subject, or department when a search request is unclear.
+- Direct users to library staff for circulation rules, renewals, fines, account issues and confirmation of physical availability.

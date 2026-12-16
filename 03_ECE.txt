@@ -1,0 +1,40 @@
+DEPARTMENT: Electronics and Communication Engineering (ECE)
+
+ABOUT THE DEPARTMENT
+The Electronics and Communication Engineering department covers electronic circuits, semiconductor devices, analog and digital communication, signal processing, embedded systems, VLSI and wireless technologies.
+
+SUBJECT AREAS AND SEARCH KEYWORDS
+Electronic devices; analog circuits; digital electronics; network theory; signals and systems; analog and digital communication; electromagnetic theory; control systems; microprocessors; embedded systems; VLSI design; digital signal processing; antenna and wave propagation.
+
+SAMPLE BOOK CATALOGUE
+Note: These are example reference titles for chatbot testing and discovery. They are NOT confirmation that the books are owned, currently available, or prescribed by the institution. Verify title, author, edition, call number and availability against the actual library catalogue.
+
+Title | Author(s) | Category
+Electronic Devices and Circuit Theory | Robert L. Boylestad and Louis Nashelsky | Electronic devices and circuits
+Microelectronic Circuits | Adel S. Sedra and Kenneth C. Smith | Analog electronics
+Digital Design | M. Morris Mano and Michael D. Ciletti | Digital logic design
+Signals and Systems | Alan V. Oppenheim, Alan S. Willsky and S. Hamid Nawab | Signals and systems
+Communication Systems | Simon Haykin | Communication engineering
+Modern Digital and Analog Communication Systems | B. P. Lathi and Zhi Ding | Communication systems
+Digital Signal Processing | John G. Proakis and Dimitris G. Manolakis | Digital signal processing
+Microprocessors and Microcontrollers | A. K. Ray and K. M. Bhurchandi | Microprocessors
+
+SUGGESTED JOURNAL AND RESEARCH SEARCHES
+Use the library's subscribed databases or approved academic repositories to search for peer-reviewed journals, conference papers and research articles in the subject areas above. Database access and subscriptions must be confirmed by the institution.
+
+FREQUENTLY ASKED QUESTIONS
+Q: What does ECE study?
+A: ECE studies electronic systems, communication technologies, signal processing, embedded systems and related hardware and software.
+
+Q: Where should I search for digital electronics books?
+A: Search the Digital Logic Design category or the title Digital Design by M. Morris Mano and Michael D. Ciletti.
+
+Q: Are these books confirmed in the college library?
+A: No. They are example references and should be checked against the actual library catalogue.
+
+CHATBOT RESPONSE GUIDELINES
+- Answer using the information in this department document.
+- If a requested title or detail is not listed, say that the document does not contain that information.
+- Never claim that a book is available, issued, reserved, or located on a shelf unless connected to a verified live library system.
+- Ask the user for a title, author, subject, or department when a search request is unclear.
+- Direct users to library staff for circulation rules, renewals, fines, account issues and confirmation of physical availability.

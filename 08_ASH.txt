@@ -1,0 +1,40 @@
+DEPARTMENT: Applied Science and Humanities (ASH)
+
+ABOUT THE DEPARTMENT
+The Applied Science and Humanities department provides foundational courses that support engineering education, including mathematics, physics, chemistry, communication, professional skills and environmental studies.
+
+SUBJECT AREAS AND SEARCH KEYWORDS
+Calculus; differential equations; linear algebra; probability and statistics; engineering physics; engineering chemistry; basic mechanics; environmental science; professional communication; technical writing; ethics; entrepreneurship and life skills.
+
+SAMPLE BOOK CATALOGUE
+Note: These are example reference titles for chatbot testing and discovery. They are NOT confirmation that the books are owned, currently available, or prescribed by the institution. Verify title, author, edition, call number and availability against the actual library catalogue.
+
+Title | Author(s) | Category
+Higher Engineering Mathematics | B. S. Grewal | Engineering mathematics
+Advanced Engineering Mathematics | Erwin Kreyszig | Engineering mathematics
+Engineering Physics | P. K. Palanisamy | Engineering physics
+Engineering Chemistry | Jain and Jain | Engineering chemistry
+Engineering Mechanics | S. Timoshenko and D. H. Young | Engineering mechanics
+Technical Communication | Meenakshi Raman and Sangeeta Sharma | Communication skills
+Environmental Studies | Benny Joseph | Environmental science
+The Elements of Style | William Strunk Jr. and E. B. White | English writing
+
+SUGGESTED JOURNAL AND RESEARCH SEARCHES
+Use the library's subscribed databases or approved academic repositories to search for peer-reviewed journals, conference papers and research articles in the subject areas above. Database access and subscriptions must be confirmed by the institution.
+
+FREQUENTLY ASKED QUESTIONS
+Q: Which books help with engineering mathematics?
+A: Higher Engineering Mathematics by B. S. Grewal and Advanced Engineering Mathematics by Erwin Kreyszig are example references.
+
+Q: What subjects are included in Applied Science and Humanities?
+A: Common areas include mathematics, physics, chemistry, communication and environmental studies.
+
+Q: Are these the exact books prescribed by my course?
+A: Not necessarily. Check your current syllabus and official reading list, and confirm the library's available editions.
+
+CHATBOT RESPONSE GUIDELINES
+- Answer using the information in this department document.
+- If a requested title or detail is not listed, say that the document does not contain that information.
+- Never claim that a book is available, issued, reserved, or located on a shelf unless connected to a verified live library system.
+- Ask the user for a title, author, subject, or department when a search request is unclear.
+- Direct users to library staff for circulation rules, renewals, fines, account issues and confirmation of physical availability.

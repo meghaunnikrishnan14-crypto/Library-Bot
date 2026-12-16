@@ -1,0 +1,40 @@
+DEPARTMENT: Information Technology (IT)
+
+ABOUT THE DEPARTMENT
+The Information Technology department focuses on applying computing technologies to manage information and build secure, reliable digital systems, including software, networks, databases, web technologies and cloud platforms.
+
+SUBJECT AREAS AND SEARCH KEYWORDS
+Information systems; programming; web technologies; database systems; computer networks; operating systems; software engineering; information security; cryptography; cloud computing; mobile application development; data analytics; IT service management.
+
+SAMPLE BOOK CATALOGUE
+Note: These are example reference titles for chatbot testing and discovery. They are NOT confirmation that the books are owned, currently available, or prescribed by the institution. Verify title, author, edition, call number and availability against the actual library catalogue.
+
+Title | Author(s) | Category
+Computer Networking: A Top-Down Approach | James F. Kurose and Keith W. Ross | Networking
+Database System Concepts | Abraham Silberschatz, Henry F. Korth and S. Sudarshan | Databases
+Software Engineering | Ian Sommerville | Software engineering
+Web Technologies | Uttam K. Roy | Web technologies
+Operating System Concepts | Abraham Silberschatz, Peter B. Galvin and Greg Gagne | Operating systems
+Cryptography and Network Security | William Stallings | Cybersecurity
+Cloud Computing: Principles and Paradigms | Rajkumar Buyya, James Broberg and Andrzej Goscinski | Cloud computing
+Data Communications and Networking | Behrouz A. Forouzan | Data communications
+
+SUGGESTED JOURNAL AND RESEARCH SEARCHES
+Use the library's subscribed databases or approved academic repositories to search for peer-reviewed journals, conference papers and research articles in the subject areas above. Database access and subscriptions must be confirmed by the institution.
+
+FREQUENTLY ASKED QUESTIONS
+Q: How is IT different from CSE?
+A: The fields overlap substantially. IT often emphasizes applying and managing computing systems and information services, while CSE also emphasizes computing foundations and system design.
+
+Q: Where can I find cybersecurity books?
+A: Search Information Security or Cryptography and Network Security.
+
+Q: Does this list confirm library availability?
+A: No. It is a suggested reference catalogue. Verify current holdings and editions with library staff.
+
+CHATBOT RESPONSE GUIDELINES
+- Answer using the information in this department document.
+- If a requested title or detail is not listed, say that the document does not contain that information.
+- Never claim that a book is available, issued, reserved, or located on a shelf unless connected to a verified live library system.
+- Ask the user for a title, author, subject, or department when a search request is unclear.
+- Direct users to library staff for circulation rules, renewals, fines, account issues and confirmation of physical availability.

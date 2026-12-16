@@ -1,0 +1,40 @@
+DEPARTMENT: Computer Science and Engineering (CSE)
+
+ABOUT THE DEPARTMENT
+The Computer Science and Engineering department covers computing fundamentals, software development, algorithms, computer systems, databases, networks, cybersecurity and emerging computing technologies.
+
+SUBJECT AREAS AND SEARCH KEYWORDS
+Programming in C, Java and Python; data structures; algorithms; computer organization; operating systems; database management systems; computer networks; software engineering; web development; cybersecurity; cloud computing.
+
+SAMPLE BOOK CATALOGUE
+Note: These are example reference titles for chatbot testing and discovery. They are NOT confirmation that the books are owned, currently available, or prescribed by the institution. Verify title, author, edition, call number and availability against the actual library catalogue.
+
+Title | Author(s) | Category
+Introduction to Algorithms | Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein | Algorithms and data structures
+Computer Networking: A Top-Down Approach | James F. Kurose and Keith W. Ross | Computer networks
+Operating System Concepts | Abraham Silberschatz, Peter B. Galvin and Greg Gagne | Operating systems
+Database System Concepts | Abraham Silberschatz, Henry F. Korth and S. Sudarshan | Database management systems
+Computer Organization and Design | David A. Patterson and John L. Hennessy | Computer architecture
+Artificial Intelligence: A Modern Approach | Stuart Russell and Peter Norvig | Artificial intelligence
+Software Engineering | Ian Sommerville | Software engineering
+Clean Code | Robert C. Martin | Software development practices
+
+SUGGESTED JOURNAL AND RESEARCH SEARCHES
+Use the library's subscribed databases or approved academic repositories to search for peer-reviewed journals, conference papers and research articles in the subject areas above. Database access and subscriptions must be confirmed by the institution.
+
+FREQUENTLY ASKED QUESTIONS
+Q: What subjects does CSE cover?
+A: CSE covers programming, algorithms, databases, operating systems, networks, software engineering and related computing areas.
+
+Q: Where can I find books on data structures?
+A: Look under the Algorithms and Data Structures category or search for the title Introduction to Algorithms.
+
+Q: Does the catalogue confirm a book is available?
+A: No. This is a sample knowledge catalogue. Check the library's live catalogue or ask library staff to confirm availability.
+
+CHATBOT RESPONSE GUIDELINES
+- Answer using the information in this department document.
+- If a requested title or detail is not listed, say that the document does not contain that information.
+- Never claim that a book is available, issued, reserved, or located on a shelf unless connected to a verified live library system.
+- Ask the user for a title, author, subject, or department when a search request is unclear.
+- Direct users to library staff for circulation rules, renewals, fines, account issues and confirmation of physical availability.

@@ -1,0 +1,40 @@
+DEPARTMENT: Civil Engineering (CE)
+
+ABOUT THE DEPARTMENT
+The Civil Engineering department covers structural engineering, construction materials, geotechnical engineering, surveying, transportation, environmental engineering, hydraulics and water resources.
+
+SUBJECT AREAS AND SEARCH KEYWORDS
+Building materials; surveying; engineering geology; strength of materials; structural analysis; reinforced concrete; steel structures; geotechnical engineering; foundation engineering; fluid mechanics; hydraulics; transportation; environmental engineering; water resources.
+
+SAMPLE BOOK CATALOGUE
+Note: These are example reference titles for chatbot testing and discovery. They are NOT confirmation that the books are owned, currently available, or prescribed by the institution. Verify title, author, edition, call number and availability against the actual library catalogue.
+
+Title | Author(s) | Category
+Surveying | B. C. Punmia, Ashok Kumar Jain and Arun Kumar Jain | Surveying
+Building Materials | S. K. Duggal | Construction materials
+Limit State Design of Reinforced Concrete | A. K. Jain | Reinforced concrete design
+Design of Steel Structures | S. K. Duggal | Steel structures
+Soil Mechanics and Foundation Engineering | K. R. Arora | Geotechnical engineering
+Fluid Mechanics and Hydraulic Machines | R. K. Bansal | Fluid mechanics
+Transportation Engineering | C. J. Khisty and B. K. Lall | Transportation engineering
+Environmental Engineering | S. K. Garg | Environmental engineering
+
+SUGGESTED JOURNAL AND RESEARCH SEARCHES
+Use the library's subscribed databases or approved academic repositories to search for peer-reviewed journals, conference papers and research articles in the subject areas above. Database access and subscriptions must be confirmed by the institution.
+
+FREQUENTLY ASKED QUESTIONS
+Q: Which books are useful for surveying?
+A: Search the Surveying category; B. C. Punmia and co-authors' Surveying is one example reference.
+
+Q: What does civil engineering include?
+A: It includes planning, design, construction and maintenance of infrastructure and the built environment.
+
+Q: Are these titles in stock?
+A: The document is a sample reference list, not a live stock record. Confirm availability with the library.
+
+CHATBOT RESPONSE GUIDELINES
+- Answer using the information in this department document.
+- If a requested title or detail is not listed, say that the document does not contain that information.
+- Never claim that a book is available, issued, reserved, or located on a shelf unless connected to a verified live library system.
+- Ask the user for a title, author, subject, or department when a search request is unclear.
+- Direct users to library staff for circulation rules, renewals, fines, account issues and confirmation of physical availability.

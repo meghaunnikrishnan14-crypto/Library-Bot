@@ -1,0 +1,40 @@
+DEPARTMENT: Artificial Intelligence and Data Science (AI & DS)
+
+ABOUT THE DEPARTMENT
+The Artificial Intelligence and Data Science department focuses on intelligent systems, machine learning, deep learning, data analysis, statistics, natural language processing, computer vision and responsible AI.
+
+SUBJECT AREAS AND SEARCH KEYWORDS
+Python for data science; probability and statistics; linear algebra; data preprocessing; exploratory data analysis; supervised and unsupervised learning; neural networks; deep learning; NLP; computer vision; big data; data visualization; generative AI; AI ethics.
+
+SAMPLE BOOK CATALOGUE
+Note: These are example reference titles for chatbot testing and discovery. They are NOT confirmation that the books are owned, currently available, or prescribed by the institution. Verify title, author, edition, call number and availability against the actual library catalogue.
+
+Title | Author(s) | Category
+Artificial Intelligence: A Modern Approach | Stuart Russell and Peter Norvig | Artificial intelligence
+Pattern Recognition and Machine Learning | Christopher M. Bishop | Machine learning and pattern recognition
+Deep Learning | Ian Goodfellow, Yoshua Bengio and Aaron Courville | Deep learning
+An Introduction to Statistical Learning | Gareth James, Daniela Witten, Trevor Hastie and Robert Tibshirani | Statistics and machine learning
+Data Mining: Concepts and Techniques | Jiawei Han, Micheline Kamber and Jian Pei | Data mining
+Python for Data Analysis | Wes McKinney | Data analysis with Python
+Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow | Aurélien Géron | Practical machine learning
+Speech and Language Processing | Daniel Jurafsky and James H. Martin | Natural language processing
+
+SUGGESTED JOURNAL AND RESEARCH SEARCHES
+Use the library's subscribed databases or approved academic repositories to search for peer-reviewed journals, conference papers and research articles in the subject areas above. Database access and subscriptions must be confirmed by the institution.
+
+FREQUENTLY ASKED QUESTIONS
+Q: What is the difference between AI and data science?
+A: AI develops systems that perform tasks requiring intelligent behaviour. Data science extracts insights from data using statistics, computing and domain knowledge.
+
+Q: Which books are useful for machine learning?
+A: Pattern Recognition and Machine Learning, An Introduction to Statistical Learning, and Hands-On Machine Learning are useful starting points.
+
+Q: Does this list show books currently available?
+A: No. Titles are suggested catalogue examples; confirm holdings and editions with the library.
+
+CHATBOT RESPONSE GUIDELINES
+- Answer using the information in this department document.
+- If a requested title or detail is not listed, say that the document does not contain that information.
+- Never claim that a book is available, issued, reserved, or located on a shelf unless connected to a verified live library system.
+- Ask the user for a title, author, subject, or department when a search request is unclear.
+- Direct users to library staff for circulation rules, renewals, fines, account issues and confirmation of physical availability.

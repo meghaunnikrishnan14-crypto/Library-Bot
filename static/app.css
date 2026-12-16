@@ -1,0 +1,52 @@
+.department-link {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+  border-radius: 8px;
+  padding: 8px;
+  text-align: left;
+  font-size: 12px;
+  color: rgba(255,255,255,.72);
+  transition: background-color .15s ease, color .15s ease;
+}
+.department-link:hover { background: rgba(255,255,255,.08); color: #fff; }
+.department-mark { width: 20px; color: rgba(199,215,165,.72); font-size: 10px; font-variant-numeric: tabular-nums; }
+.suggestion {
+  display: flex;
+  min-height: 54px;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(25,57,47,.14);
+  border-radius: 9px;
+  background: rgba(255,255,255,.76);
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1c2924;
+  transition: border-color .15s ease, transform .15s ease, background-color .15s ease;
+}
+.suggestion:hover { transform: translateY(-1px); border-color: rgba(25,57,47,.36); background: #fff; }
+.mobile-department {
+  flex: none;
+  border: 1px solid rgba(25,57,47,.15);
+  border-radius: 999px;
+  background: rgba(255,255,255,.75);
+  padding: 7px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #19392f;
+}
+.text-prompt {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgba(28,41,36,.72);
+}
+.text-prompt:hover { color: #19392f; }
